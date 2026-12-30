@@ -36,4 +36,4 @@ We may update this Privacy Policy from time to time if new features are added to
 
 ## 8. Contact Us
 If you have any questions or concerns about this Privacy Policy, please contact us at:  
-**Email:** [TVOJ_EMAIL@gmail.com]
+**Email:** neske.90gm@gmail.com
